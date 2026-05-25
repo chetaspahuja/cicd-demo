@@ -1,4 +1,4 @@
-from app import add
+import app
 
 def test_add():
-    assert add(3,5)== 8
+    assert app.add(3,5)== 8
