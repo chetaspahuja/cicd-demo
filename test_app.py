@@ -1,4 +1,4 @@
-import app
+import cicd_app
 
 def test_add():
-    assert app.add(3,5)== 8
+    assert cicd_app.add(3,5)== 8
